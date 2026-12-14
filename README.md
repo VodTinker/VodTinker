@@ -18,7 +18,7 @@
 
 <!-- ─── ABOUT ME ──────────────────────────────────────────────────── -->
 
-<h2 align="center"><img src="https://api.iconify.design/ph:user-gear-fill.svg?color=%23F0C87A" width="28" height="28" style="vertical-align: middle; margin-bottom: 4px;"/> About Me</h2>
+<h2 align="center"><img src="https://api.iconify.design/ph/user-gear-fill.svg?color=%23F0C87A" width="28" height="28" style="vertical-align: middle; margin-bottom: 4px;"/> About Me</h2>
 
 <table align="center">
 <tr>
@@ -26,33 +26,96 @@
 
 ### ✧ Who am I?
 
-- <img src="https://api.iconify.design/ph:wrench-fill.svg?color=%23F0C87A" width="18" height="18" style="vertical-align: middle; margin-bottom: 2px;"/> **Sysadmin & Fullstack Developer** based in Spain 🇪🇸
-- <img src="https://api.iconify.design/ph:plant-fill.svg?color=%23C9544D" width="18" height="18" style="vertical-align: middle; margin-bottom: 2px;"/> Currently exploring **edge computing**, **AI integrations**, and **homelab infrastructure**
-- <img src="https://api.iconify.design/simple-icons:linux.svg?color=%23E4DAF2" width="18" height="18" style="vertical-align: middle; margin-bottom: 2px;"/> Daily driving **Linux** — can't live without the terminal
-- <img src="https://api.iconify.design/ph:lightning-fill.svg?color=%23F0C87A" width="18" height="18" style="vertical-align: middle; margin-bottom: 2px;"/> Obsessed with **performance optimization** and clean architecture
-- <img src="https://api.iconify.design/ph:sparkles-fill.svg?color=%23C9B4D6" width="18" height="18" style="vertical-align: middle; margin-bottom: 2px;"/> Anime enthusiast — always watching something new
+- <img src="https://api.iconify.design/ph/wrench-fill.svg?color=%23F0C87A" width="18" height="18" style="vertical-align: middle; margin-bottom: 2px;"/> **Sysadmin & fullstack dev** from Gijón, Spain 🇪🇸, finishing my **ASIR** degree
+- <img src="https://api.iconify.design/ph/hard-drives-fill.svg?color=%23C9B4D6" width="18" height="18" style="vertical-align: middle; margin-bottom: 2px;"/> I **self-host everything** on my own VPS: reverse proxy, mesh VPN, mail, CDN and demos
+- <img src="https://api.iconify.design/simple-icons/linux.svg?color=%23E4DAF2" width="18" height="18" style="vertical-align: middle; margin-bottom: 2px;"/> Daily driving **CachyOS**: the terminal is home
+- <img src="https://api.iconify.design/ph/lightning-fill.svg?color=%23C9544D" width="18" height="18" style="vertical-align: middle; margin-bottom: 2px;"/> I like small, fast tools: one binary, one SQLite file, no drama
+- <img src="https://api.iconify.design/ph/sparkle-fill.svg?color=%23C9B4D6" width="18" height="18" style="vertical-align: middle; margin-bottom: 2px;"/> Anime enthusiast, always watching something new
 
 </td>
 <td width="50%" valign="top">
 
 ### ✧ Currently...
 
-- <img src="https://api.iconify.design/ph:telescope-fill.svg?color=%23F0C87A" width="18" height="18" style="vertical-align: middle; margin-bottom: 2px;"/> Working on fullstack projects with **Astro + React**
-- <img src="https://api.iconify.design/ph:book-open-fill.svg?color=%23C9B4D6" width="18" height="18" style="vertical-align: middle; margin-bottom: 2px;"/> Learning more about **Docker orchestration** and **CI/CD pipelines**
-- <img src="https://api.iconify.design/ph:headphones-fill.svg?color=%23E4DAF2" width="18" height="18" style="vertical-align: middle; margin-bottom: 2px;"/> Listening to anime OSTs while coding
-- <img src="https://api.iconify.design/ph:lightning-fill.svg?color=%23C9544D" width="18" height="18" style="vertical-align: middle; margin-bottom: 2px;"/> Fueled by energy drinks and determination
+- <img src="https://api.iconify.design/ph/gear-six-fill.svg?color=%23F0C87A" width="18" height="18" style="vertical-align: middle; margin-bottom: 2px;"/> Building **Rust** backends (axum + SQLite) with **React** frontends
+- <img src="https://api.iconify.design/ph/game-controller-fill.svg?color=%23C9544D" width="18" height="18" style="vertical-align: middle; margin-bottom: 2px;"/> Making a 3D anime exploration game in **Godot 4**
+- <img src="https://api.iconify.design/ph/database-fill.svg?color=%23C9B4D6" width="18" height="18" style="vertical-align: middle; margin-bottom: 2px;"/> Keeping **OpenXixón**, Gijón's open-data API, fed every day
+- <img src="https://api.iconify.design/ph/headphones-fill.svg?color=%23E4DAF2" width="18" height="18" style="vertical-align: middle; margin-bottom: 2px;"/> Listening to anime OSTs while coding
 
 ```
- ╭─────────────────────╮
- │  STATUS: Online ✓   │
- │  MOOD: Productive   │
- │  ENERGY: Charged ⚡ │
- ╰─────────────────────╯
+ ╭──────────────────────────╮
+ │  STATUS: Shipping ✓      │
+ │  STACK:  Rust · TS · Py  │
+ │  HOST:   my own VPS      │
+ ╰──────────────────────────╯
 ```
 
 </td>
 </tr>
 </table>
+
+---
+
+<!-- ─── PROJECTS ──────────────────────────────────────────────────── -->
+
+<h2 align="center"><img src="https://api.iconify.design/ph/rocket-launch-fill.svg?color=%23F0C87A" width="28" height="28" style="vertical-align: middle; margin-bottom: 4px;"/> Featured Projects</h2>
+
+<p align="center"><i>「 Things I built and actually run 」</i></p>
+
+<table align="center">
+<tr>
+<td width="50%" valign="top">
+
+<a href="https://anibuild.online"><img src="https://cdn.vodtinker.dev/github/projects/anibuild.webp" alt="ANIBUILD website" width="100%"/></a>
+
+### ANIBUILD
+
+Terminal AI coding agent: a fullscreen, mouse-interactive TUI with codebase-aware context. Built on top of xAI's grok-build harness.
+
+<a href="https://anibuild.online"><img src="https://img.shields.io/badge/Website-2D1B4E?style=flat-square&logo=firefox&logoColor=F0C87A" alt="Website"/></a> <a href="https://github.com/VodTinker/anime-build"><img src="https://img.shields.io/badge/Code-2D1B4E?style=flat-square&logo=github&logoColor=F0C87A" alt="Code"/></a> <img src="https://img.shields.io/badge/Rust-1A1B2E?style=flat-square&logo=rust&logoColor=E4DAF2" alt="Rust"/>
+
+</td>
+<td width="50%" valign="top">
+
+<a href="https://openxixon.vodtinker.dev"><img src="https://cdn.vodtinker.dev/github/projects/openxixon.webp" alt="OpenXixón open data portal" width="100%"/></a>
+
+### OpenXixón
+
+Gijón's public data in one place: air quality, census, investments, fines and incidents, updated daily, with a free REST API.
+
+<a href="https://openxixon.vodtinker.dev"><img src="https://img.shields.io/badge/Website-2D1B4E?style=flat-square&logo=firefox&logoColor=F0C87A" alt="Website"/></a> <a href="https://github.com/VodTinker/openxixon-source"><img src="https://img.shields.io/badge/Code-2D1B4E?style=flat-square&logo=github&logoColor=F0C87A" alt="Code"/></a> <img src="https://img.shields.io/badge/Astro_%2B_Supabase-1A1B2E?style=flat-square&logo=astro&logoColor=E4DAF2" alt="Astro + Supabase"/>
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+<a href="https://till-demo.vodtinker.dev"><img src="https://cdn.vodtinker.dev/github/projects/till-hub.webp" alt="till-hub dashboard" width="100%"/></a>
+
+### till-hub
+
+Local hub for a retail store team: shift handover, reminders, device tests and warranty tracking. One Rust binary with an embedded React UI that runs on Windows or a Raspberry Pi.
+
+<a href="https://till-demo.vodtinker.dev"><img src="https://img.shields.io/badge/Live_demo-2D1B4E?style=flat-square&logo=googlechrome&logoColor=F0C87A" alt="Live demo"/></a> <img src="https://img.shields.io/badge/Rust_%2B_React-1A1B2E?style=flat-square&logo=rust&logoColor=E4DAF2" alt="Rust + React"/> <sub>demo data resets nightly</sub>
+
+</td>
+<td width="50%" valign="top">
+
+<a href="https://vodtinker.dev"><img src="https://cdn.vodtinker.dev/github/projects/portfolio.webp" alt="vodtinker.dev portfolio" width="100%"/></a>
+
+### vodtinker.dev
+
+My portfolio as a retro game: quests, an inventory for the tech stack, several languages and an AI assistant you can chat with.
+
+<a href="https://vodtinker.dev"><img src="https://img.shields.io/badge/Website-2D1B4E?style=flat-square&logo=firefox&logoColor=F0C87A" alt="Website"/></a> <a href="https://github.com/VodTinker/portfolio-daniel"><img src="https://img.shields.io/badge/Code-2D1B4E?style=flat-square&logo=github&logoColor=F0C87A" alt="Code"/></a> <img src="https://img.shields.io/badge/React_%2B_TS-1A1B2E?style=flat-square&logo=react&logoColor=E4DAF2" alt="React + TS"/>
+
+</td>
+</tr>
+</table>
+
+<p align="center">
+  <sub>Also: <a href="https://blog.vodtinker.dev">blog.vodtinker.dev</a> (Astro) · <a href="https://github.com/VodTinker/ZeroBrave">ZeroBrave</a> · <a href="https://github.com/VodTinker/croptix">croptix</a></sub>
+</p>
 
 ---
 
@@ -64,25 +127,32 @@
 
 <table align="center">
 <tr>
-<td align="center" width="33%">
+<td align="center" width="25%">
 
 **⚔️ Frontend**
 
-<a href="https://skillicons.dev"><img src="https://skillicons.dev/icons?i=astro,react,ts,js,html,css,tailwind&perline=4" alt="Frontend"/></a>
+<a href="https://skillicons.dev"><img src="https://skillicons.dev/icons?i=astro,react,ts,tailwind&perline=2" alt="Frontend"/></a>
 
 </td>
-<td align="center" width="33%">
+<td align="center" width="25%">
 
-**🛡️ Backend & Infra**
+**🛡️ Backend & Data**
 
-<a href="https://skillicons.dev"><img src="https://skillicons.dev/icons?i=nodejs,bun,cloudflare,docker,nginx,linux&perline=3" alt="Backend"/></a>
+<a href="https://skillicons.dev"><img src="https://skillicons.dev/icons?i=rust,bun,py,supabase,postgres,sqlite&perline=3" alt="Backend and data"/></a>
 
 </td>
-<td align="center" width="33%">
+<td align="center" width="25%">
 
-**🧪 Tools & Workflow**
+**🏰 Infra**
 
-<a href="https://skillicons.dev"><img src="https://skillicons.dev/icons?i=git,github,vscode,figma,md&perline=3" alt="Tools"/></a>
+<a href="https://skillicons.dev"><img src="https://skillicons.dev/icons?i=linux,arch,docker,nginx,cloudflare,githubactions&perline=3" alt="Infra"/></a>
+
+</td>
+<td align="center" width="25%">
+
+**🧪 Tools**
+
+<a href="https://skillicons.dev"><img src="https://skillicons.dev/icons?i=git,github,vscode,godot&perline=2" alt="Tools"/></a>
 
 </td>
 </tr>
@@ -90,39 +160,26 @@
 
 ---
 
-<!-- ─── GITHUB ANALYTICS ─────────────────────────────────────────── -->
+<!-- ─── GITHUB ANALYTICS (self-hosted, rebuilt every 6 h on my VPS) ── -->
 
-<h2 align="center"><img src="https://api.iconify.design/ph:chart-bar-fill.svg?color=%23F0C87A" width="28" height="28" style="vertical-align: middle; margin-bottom: 4px;"/> GitHub Analytics</h2>
+<h2 align="center"><img src="https://api.iconify.design/ph/chart-bar-fill.svg?color=%23F0C87A" width="28" height="28" style="vertical-align: middle; margin-bottom: 4px;"/> GitHub Analytics</h2>
 
 <p align="center">
-  <img width="49%" src="https://github-readme-stats.vercel.app/api?username=VodTinker&show_icons=true&hide_border=true&bg_color=1a1b2e&title_color=f0c87a&text_color=e4daf2&icon_color=c9544d&ring_color=f0c87a&count_private=true" alt="GitHub Stats"/>
-  <img width="49%" src="https://github-readme-streak-stats.herokuapp.com/?user=VodTinker&hide_border=true&background=1a1b2e&ring=f0c87a&fire=c9544d&currStreakNum=e4daf2&currStreakLabel=f0c87a&sideNums=e4daf2&sideLabels=c9b4d6&dates=8b8da8" alt="GitHub Streak"/>
+  <img width="49%" src="https://cdn.vodtinker.dev/github/stats.svg" alt="GitHub stats"/>
+  <img width="49%" src="https://cdn.vodtinker.dev/github/langs.svg" alt="Top languages"/>
 </p>
 
 <p align="center">
-  <img width="40%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=VodTinker&layout=compact&hide_border=true&bg_color=1a1b2e&title_color=f0c87a&text_color=e4daf2" alt="Top Languages"/>
+  <img width="98%" src="https://cdn.vodtinker.dev/github/activity.svg" alt="Contribution activity"/>
 </p>
 
-<!-- Activity Graph -->
-<p align="center">
-  <img width="98%" src="https://github-readme-activity-graph.vercel.app/graph?username=VodTinker&bg_color=1a1b2e&color=e4daf2&line=f0c87a&point=c9544d&area=true&area_color=2d1b4e&hide_border=true" alt="Contribution Graph"/>
-</p>
-
----
-
-<!-- ─── TROPHIES ──────────────────────────────────────────────────── -->
-
-<h2 align="center"><img src="https://api.iconify.design/ph:trophy-fill.svg?color=%23F0C87A" width="28" height="28" style="vertical-align: middle; margin-bottom: 4px;"/> Achievement Unlocked</h2>
-
-<p align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=VodTinker&theme=discord&no-bg=true&no-frame=true&column=7&margin-w=10" alt="Trophies"/>
-</p>
+<p align="center"><sub>Self-hosted cards, rebuilt every 6 hours on my own server from public GitHub data.</sub></p>
 
 ---
 
 <!-- ─── SNAKE ─────────────────────────────────────────────────────── -->
 
-<h2 align="center"><img src="https://api.iconify.design/ph:snake-fill.svg?color=%23F0C87A" width="28" height="28" style="vertical-align: middle; margin-bottom: 4px;"/> Contribution Snake</h2>
+<h2 align="center"><img src="https://api.iconify.design/mdi/snake.svg?color=%23F0C87A" width="28" height="28" style="vertical-align: middle; margin-bottom: 4px;"/> Contribution Snake</h2>
 
 <p align="center">
   <picture>
@@ -139,7 +196,7 @@
 
 <!-- ─── CONNECT ───────────────────────────────────────────────────── -->
 
-<h2 align="center"><img src="https://api.iconify.design/ph:link-fill.svg?color=%23F0C87A" width="28" height="28" style="vertical-align: middle; margin-bottom: 4px;"/> Connect</h2>
+<h2 align="center"><img src="https://api.iconify.design/ph/link-fill.svg?color=%23F0C87A" width="28" height="28" style="vertical-align: middle; margin-bottom: 4px;"/> Connect</h2>
 
 <p align="center">
   <a href="https://github.com/VodTinker">
